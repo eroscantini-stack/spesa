@@ -1,6 +1,6 @@
 // Tiene in cache l'interfaccia, così l'app si apre anche senza rete al supermercato.
 // I dati della lista li gestisce Firestore con la sua cache offline.
-const CACHE = 'spesa-v4';
+const CACHE = 'spesa-v5';
 const FILE = ['./', 'index.html', 'style.css', 'app.js', 'config.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png'];
 
 self.addEventListener('install', (e) => {

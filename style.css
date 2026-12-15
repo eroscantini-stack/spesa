@@ -108,13 +108,18 @@ ul { list-style: none; margin: 0; padding: 0 0 6px; }
 .tocca {
   flex: 1; display: flex; align-items: center; gap: 14px; padding: 13px 8px 13px 16px; min-height: 56px; text-align: left;
 }
+/* Cerchio di spunta */
 .check {
-  flex: none; width: 26px; height: 26px; border-radius: 50%; border: 2.5px solid var(--c, var(--tenue));
-  display: grid; place-items: center; transition: background .18s, transform .18s;
+  flex: none; position: relative; width: 28px; height: 28px; border-radius: 50%; border: 2.5px solid var(--c, var(--tenue));
+  display: grid; place-items: center; transition: background .2s, border-color .2s;
 }
-.check::after {
-  content: ""; width: 7px; height: 12px; border: solid var(--accento-testo); border-width: 0 3px 3px 0;
-  transform: rotate(45deg) translate(-1px, -1px) scale(0); transition: transform .18s;
+.check svg { width: 18px; height: 18px; overflow: visible; }
+.check path {
+  fill: none; stroke: var(--accento-testo); stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 22; stroke-dashoffset: 22;
+}
+.check::before {
+  content: ""; position: absolute; inset: -3px; border-radius: 50%; border: 3px solid var(--accento); opacity: 0; pointer-events: none;
 }
 .nome { flex: 1; font-size: 17px; line-height: 1.3; word-break: break-word; }
 .da {
@@ -124,11 +129,43 @@ ul { list-style: none; margin: 0; padding: 0 0 6px; }
 .altro { width: 48px; color: var(--tenue); font-size: 20px; border-radius: 12px; }
 .tocca:active, .altro:active { background: var(--card-2); }
 
-.art.preso .check, .art.fatto .check { background: var(--accento); border-color: var(--accento); transform: scale(1.08); }
-.art.preso .check::after, .art.fatto .check::after { transform: rotate(45deg) translate(-1px, -1px) scale(1); }
-.art.preso .nome { opacity: .5; text-decoration: line-through; transition: opacity .18s; }
-.art.fatto .nome { color: var(--tenue); text-decoration: line-through; }
-.art.torna .check { background: transparent; transform: scale(.9); }
+/* Stati: già nel carrello */
+.art.fatto .check { background: var(--accento); border-color: var(--accento); }
+.art.fatto .check path { stroke-dashoffset: 0; }
+.art.fatto .testo { color: var(--tenue); background-size: 100% 2px; }
+.testo {
+  background: linear-gradient(currentColor, currentColor) no-repeat right 55% / 0 2px;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  transition: background-size .3s ease .12s, color .3s ease .12s;
+}
+
+/* Animazione: spunta */
+.art.preso .check { animation: rimbalzo .42s cubic-bezier(.3, 1.6, .5, 1) both; background: var(--accento); border-color: var(--accento); }
+.art.preso .check path { animation: disegna .28s ease-out .12s both; }
+.art.preso .check::before { animation: onda .5s ease-out both; }
+.art.preso .testo { background-size: 100% 2px; color: var(--tenue); }
+
+/* Animazione: tolgo la spunta */
+.art.torna .check { animation: sgonfia .3s ease both; }
+.art.torna .check path { animation: cancella .2s ease-in both; }
+.art.torna .testo { background-size: 0 2px; color: var(--testo); transition-delay: 0s; }
+
+/* La riga si richiude e quella spostata entra */
+.art { transition: height .22s ease, opacity .2s ease, transform .22s ease; }
+.reparto { transition: height .22s ease, opacity .2s ease, margin .22s ease; }
+.reparto.chiudi { overflow: hidden; opacity: 0; }
+.art.chiudi { overflow: hidden; opacity: 0; transform: translateX(24px); }
+.art.fatto.chiudi { transform: translateX(-24px); }
+.art.arriva { animation: arriva .45s cubic-bezier(.2, .9, .3, 1.15) both; }
+.art.arriva .tocca { animation: lampo .9s ease .1s; }
+
+@keyframes rimbalzo { 0% { transform: scale(1); } 35% { transform: scale(.78); } 70% { transform: scale(1.18); } 100% { transform: scale(1); } }
+@keyframes disegna { from { stroke-dashoffset: 22; } to { stroke-dashoffset: 0; } }
+@keyframes onda { 0% { opacity: .7; transform: scale(.9); } 100% { opacity: 0; transform: scale(1.9); } }
+@keyframes sgonfia { 0% { transform: scale(1); background: var(--accento); border-color: var(--accento); } 50% { transform: scale(.82); } 100% { transform: scale(1); background: transparent; } }
+@keyframes cancella { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 22; } }
+@keyframes arriva { from { opacity: 0; transform: translateY(-10px) scale(.97); } to { opacity: 1; transform: none; } }
+@keyframes lampo { 0%, 100% { background: transparent; } 30% { background: color-mix(in srgb, var(--accento) 16%, transparent); } }
 .art.flash { animation: flash 1.2s ease; }
 
 /* ---------- Carrello ---------- */
