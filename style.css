@@ -230,3 +230,9 @@ body.scrivendo .toast { bottom: calc(var(--barra-h) + 80px); }
 @keyframes flash { 0%, 100% { background: transparent; } 25% { background: color-mix(in srgb, var(--accento) 25%, transparent); } }
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* Spunta e testo allineati a destra (richiesta di Eros) */
+.art { flex-direction: row-reverse; }
+.tocca { flex-direction: row-reverse; text-align: right; padding: 13px 16px 13px 4px; }
+.nome { text-align: right; }
+.art + .art::before { left: 56px; right: 58px; }
