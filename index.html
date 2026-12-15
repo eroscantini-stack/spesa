@@ -9,8 +9,8 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="style.css?v=6">
-  <script src="config.js?v=6"></script>
+  <link rel="stylesheet" href="style.css?v=7">
+  <script src="config.js?v=7"></script>
 </head>
 <body>
   <!-- Accesso -->
@@ -87,8 +87,19 @@
     </div>
   </dialog>
 
+ <!-- Conferma -->
+  <dialog id="conferma" class="sheet">
+    <div class="maniglia"></div>
+    <p id="conferma-titolo" class="menu-nome"></p>
+    <p id="conferma-testo" class="conferma-testo"></p>
+    <div class="azioni">
+      <button type="button" id="conferma-annulla" class="secondario">Annulla</button>
+      <button type="button" id="conferma-ok" class="primario">OK</button>
+    </div>
+  </dialog>
+
   <div id="toast" class="toast" role="status" hidden></div>
 
-  <script src="app.js?v=6" defer></script>
+  <script src="app.js?v=7" defer></script>
 </body>
 </html>
