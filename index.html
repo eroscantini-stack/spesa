@@ -9,8 +9,8 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="style.css?v=b6429790ee">
-  <script src="config.js?v=b6429790ee"></script>
+  <link rel="stylesheet" href="style.css?v=036766aafe">
+  <script src="config.js?v=036766aafe"></script>
 </head>
 <body>
   <!-- Accesso -->
@@ -44,7 +44,7 @@
     <div id="vuoto" class="vuoto" hidden>
       <div class="vuoto-ico">🧺</div>
       <p><strong>La lista è vuota</strong></p>
-      <p>Scrivi qui sotto cosa serve.<br>Puoi aggiungere più cose insieme separandole con una virgola.</p>
+      <p>Scrivi qui sotto cosa serve, oppure tocca 🎙 e dillo a voce.<br>Puoi aggiungere più cose insieme: "latte, pane e due yogurt".</p>
     </div>
   </div>
 
@@ -55,6 +55,9 @@
     <div class="riga-input">
       <button type="button" id="reparto-btn" class="reparto-btn" aria-label="Scegli reparto"></button>
       <input id="nuovo" type="text" enterkeyhint="done" placeholder="Aggiungi… (es. latte, mele)" aria-label="Nuovo articolo" maxlength="300">
+ <button id="microfono" type="button" class="piu mic" aria-label="Aggiungi a voce" hidden>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+      </button>
       <button id="aggiungi" type="submit" class="piu" aria-label="Aggiungi" disabled>
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
       </button>
@@ -121,6 +124,6 @@
 
   <div id="toast" class="toast" role="status" hidden></div>
 
-  <script type="module" src="js/main.js?v=b6429790ee"></script>
+  <script type="module" src="js/main.js?v=036766aafe"></script>
 </body>
 </html>
