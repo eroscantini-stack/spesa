@@ -1,11 +1,12 @@
 {
  "negozio": "PONTASSIEVE",
- "aggiornato": "2026-12-16T14:15:35.390Z",
+ "aggiornato": "2026-12-16T14:31:23.498Z",
  "volantini": [
   {
    "titolo": "Volantino Coop.fi",
    "dal": "2026-12-17T00:01:00.000+01:00",
    "al": "2026-12-24T23:59:00.000+01:00",
+   "pdf": "https://www.coopfirenze.it/content/dam/unicoop/negozi-e-promo/negozi/volantini/ufi-a/PROMO%2026%20A%20GS%20UFI_14.pdf",
    "offerte": [
     {
      "nome": "Gamberi argentini arbi",
@@ -2491,8 +2492,7 @@
      "sconto": 10,
      "soloSoci": false
     }
-   ],
-   "pdf": "https://www.coopfirenze.it/content/dam/unicoop/negozi-e-promo/negozi/volantini/ufi-a/PROMO%2026%20A%20GS%20UFI_14.pdf"
+   ]
   }
  ]
 }
