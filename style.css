@@ -282,3 +282,10 @@ body.scrivendo .toast { bottom: calc(var(--barra-h) + 80px); }
 .tocca { flex-direction: row-reverse; text-align: right; padding: 13px 16px 13px 4px; }
 .nome { text-align: right; }
 .art + .art::before { left: 56px; right: 58px; }
+
+/* Prodotti abituali e suggerimenti */
+.chips-etichetta { flex: none; align-self: center; font-size: 12px; font-weight: 700; color: var(--tenue); text-transform: uppercase; letter-spacing: .05em; padding: 0 2px; }
+#suggerimenti button { border-color: color-mix(in srgb, var(--c, var(--bordo)) 40%, var(--bordo)); transition: transform .12s, opacity .12s; }
+#suggerimenti button.via { transform: scale(.6); opacity: 0; }
+body.con-chips #app { padding-bottom: calc(var(--barra-h) + 90px + env(safe-area-inset-bottom)); }
+body.con-chips .toast { bottom: calc(var(--barra-h) + 76px + env(safe-area-inset-bottom)); }
