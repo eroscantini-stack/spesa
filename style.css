@@ -392,3 +392,34 @@ html, body { overflow-x: clip; }
 .off.presa .off-nome { color: var(--tenue); }
 .off-vuoto { text-align: center; color: var(--tenue); padding: 40px 20px; }
 .off-nota { flex: none; font-size: 11.5px; color: var(--tenue); margin: 8px 0 0; line-height: 1.4; }
+
+/* Chi è al super */
+.presenza {
+  display: flex; align-items: center; gap: 12px; margin: 4px 0 12px; padding: 10px 14px; border-radius: 14px;
+  background: color-mix(in srgb, var(--accento) 16%, var(--card)); border: 1px solid color-mix(in srgb, var(--accento) 45%, var(--bordo));
+  animation: sale .25s ease;
+}
+.presenza[hidden] { display: none; }
+.presenza-ico { font-size: 24px; animation: dondola 1.6s ease-in-out infinite; }
+.presenza strong { display: block; font-size: 15px; }
+.presenza small { color: var(--tenue); font-size: 13px; }
+@keyframes dondola { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+@media (prefers-reduced-motion: reduce) { .presenza-ico { animation: none; } }
+
+/* Ordine dei reparti */
+.ordine-lista { list-style: none; margin: 14px 0 6px; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.ordine-lista li {
+  display: flex; align-items: center; gap: 10px; padding: 6px 6px 6px 12px; border-radius: 14px;
+  background: var(--card-2); border-left: 4px solid var(--c);
+}
+.ordine-lista li.spostato { animation: ordine-flash .5s ease; }
+@keyframes ordine-flash { 30% { box-shadow: 0 0 0 2px var(--c); } }
+.ordine-num { width: 18px; color: var(--tenue); font-size: 13px; font-weight: 700; text-align: center; }
+.ordine-nome { flex: 1; font-size: 16px; font-weight: 600; }
+.ordine-lista button {
+  width: 44px; height: 44px; border-radius: 12px; font-size: 20px; font-weight: 700;
+  background: var(--card); color: var(--testo); border: 1px solid var(--bordo);
+}
+.ordine-lista button:disabled { opacity: .3; }
+.ordine-lista button:not(:disabled):active { transform: scale(.92); }
+.link-tenue { background: none; border: 0; color: var(--tenue); font-size: 14px; text-decoration: underline; padding: 8px 0; }

@@ -9,8 +9,8 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="style.css?v=e9ee4bb6c0">
-  <script src="config.js?v=e9ee4bb6c0"></script>
+  <link rel="stylesheet" href="style.css?v=a56b1571af">
+  <script src="config.js?v=a56b1571af"></script>
 </head>
 <body>
   <!-- Accesso -->
@@ -41,6 +41,7 @@
       </div>
     </header>
     <div id="banner" class="banner" hidden></div>
+    <div id="presenza" class="presenza" role="status" hidden></div>
     <main id="lista"></main>
     <div id="vuoto" class="vuoto" hidden>
       <div class="vuoto-ico">🧺</div>
@@ -108,9 +109,23 @@
       <button type="button" id="installa" class="primario" hidden>📲 Installa sul telefono</button>
       <button type="button" id="suoni" class="secondario">🔊 Suoni attivi</button>
       <button type="button" id="vibrazione" class="secondario">📳 Vibrazione attiva</button>
+      <button type="button" id="ordine-apri" class="secondario">🧭 Ordine dei reparti</button>
       <button type="button" id="svuota-abituali" class="secondario">⭐ Svuota gli abituali</button>
       <button type="button" id="esci" class="secondario">Esci</button>
       <button type="button" id="menu-chiudi" class="secondario">Chiudi</button>
+    </div>
+  </dialog>
+
+  <!-- Ordine dei reparti -->
+  <dialog id="ordine" class="sheet">
+    <div class="maniglia"></div>
+    <p class="menu-nome">🧭 Ordine dei reparti</p>
+    <p class="info">Mettili nell'ordine in cui li trovi in negozio: la lista seguirà questo giro, per tutti e due.</p>
+    <ol id="ordine-lista" class="ordine-lista"></ol>
+    <button type="button" id="ordine-predefinito" class="link-tenue">Ripristina l'ordine predefinito</button>
+    <div class="azioni">
+      <button type="button" id="ordine-annulla" class="secondario">Annulla</button>
+      <button type="button" id="ordine-salva" class="primario">Salva</button>
     </div>
   </dialog>
 
@@ -143,6 +158,6 @@
 
   <div id="toast" class="toast" role="status" hidden></div>
 
-  <script type="module" src="js/main.js?v=e9ee4bb6c0"></script>
+  <script type="module" src="js/main.js?v=a56b1571af"></script>
 </body>
 </html>
