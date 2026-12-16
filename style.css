@@ -442,3 +442,22 @@ html, body { overflow-x: clip; }
 .griglia-colori button.attivo { border-color: var(--testo); box-shadow: inset 0 0 0 2px var(--card); }
 #rep-elimina:disabled { opacity: .35; }
 #reparti-negozi .secondario:disabled { opacity: .55; }
+
+/* Etichetta offerta Coop sulla riga (tocco = pannello offerte filtrato sul prodotto) */
+.off-tag {
+  flex: none; align-self: center; display: inline-flex; align-items: center; gap: 3px;
+  margin: 0 -4px 0 4px; padding: 4px 8px; border-radius: 12px; font-size: 13px; font-weight: 800;
+  background: color-mix(in srgb, #ff6b6b 16%, transparent); color: #ff6b6b; white-space: nowrap;
+}
+.off-tag:active { transform: scale(.95); }
+body.modo-spesa .off-tag { font-size: 15px; padding: 6px 10px; }
+
+/* Novità aggiunte dall'altra persona */
+.nuovo-tag {
+  font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em;
+  padding: 2px 7px; border-radius: 9px; background: color-mix(in srgb, #f783ac 22%, transparent); color: #f783ac;
+}
+.art.nuovo .tocca { background: linear-gradient(to left, color-mix(in srgb, #f783ac 10%, transparent), transparent 70%); }
+
+/* "Forse serve": prodotti che di solito a quest'ora sono finiti */
+#suggerimenti button.dovuto { border-style: dashed; border-color: var(--c, var(--accento)); font-weight: 700; }
