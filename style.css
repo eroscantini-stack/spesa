@@ -312,3 +312,25 @@ body.con-chips .toast { bottom: calc(var(--barra-h) + 76px + env(safe-area-inset
 .note-rapide { padding-top: 8px; }
 .note-rapide button { height: 32px; font-size: 13px; padding: 0 12px; box-shadow: none; }
 .sheet { max-height: 92dvh; overflow-y: auto; }
+
+/* Pulsante e modalità spesa */
+.top-azioni { display: flex; align-items: center; gap: 10px; }
+.btn-spesa {
+  height: 40px; padding: 0 14px; border-radius: 20px; display: flex; align-items: center; gap: 6px; font-size: 17px;
+  background: var(--card); border: 1px solid var(--bordo); transition: background .15s, transform .1s;
+}
+.btn-spesa span { font-size: 13px; font-weight: 700; }
+.btn-spesa:active { transform: scale(.95); }
+.btn-spesa[aria-pressed="true"] { background: var(--accento); color: var(--accento-testo); border-color: var(--accento); }
+body.modo-spesa .tocca { min-height: 72px; padding-top: 16px; padding-bottom: 16px; gap: 16px; }
+body.modo-spesa .nome { font-size: 21px; }
+body.modo-spesa .check { width: 36px; height: 36px; border-width: 3px; }
+body.modo-spesa .check svg { width: 22px; height: 22px; }
+body.modo-spesa .altro { width: 54px; font-size: 24px; }
+body.modo-spesa .reparto h2 { font-size: 14px; padding-top: 14px; }
+body.modo-spesa .art + .art::before { left: 62px; right: 66px; }
+body.modo-spesa .top h1 { font-size: 26px; }
+html, body { overflow-x: clip; }
+.btn-spesa span { white-space: nowrap; }
+.top > div:first-child { min-width: 0; }
+.top p { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

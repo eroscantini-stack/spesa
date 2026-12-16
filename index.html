@@ -9,8 +9,8 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="style.css?v=da5cdd6235">
-  <script src="config.js?v=da5cdd6235"></script>
+  <link rel="stylesheet" href="style.css?v=b6429790ee">
+  <script src="config.js?v=b6429790ee"></script>
 </head>
 <body>
   <!-- Accesso -->
@@ -34,7 +34,10 @@
         <h1>Spesa <span id="stato-sync" class="sync"></span></h1>
         <p id="conteggio">Caricamento…</p>
       </div>
-      <button id="avatar" class="avatar" aria-label="Menu">?</button>
+      <div class="top-azioni">
+        <button id="modo-spesa" class="btn-spesa" aria-pressed="false" title="Modalità spesa: schermo sempre acceso e pulsanti grandi">🛒<span>Al super</span></button>
+        <button id="avatar" class="avatar" aria-label="Menu">?</button>
+      </div>
     </header>
     <div id="banner" class="banner" hidden></div>
     <main id="lista" aria-live="polite"></main>
@@ -118,6 +121,6 @@
 
   <div id="toast" class="toast" role="status" hidden></div>
 
-  <script type="module" src="js/main.js?v=da5cdd6235"></script>
+  <script type="module" src="js/main.js?v=b6429790ee"></script>
 </body>
 </html>
