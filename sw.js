@@ -1,7 +1,7 @@
 // Service worker generato da build.mjs: non modificare public/sw.js a mano.
 // Strategia: l'app si apre SUBITO dalla cache (anche senza rete); gli aggiornamenti
 // arrivano quando cambia questo file (nuova versione) e la pagina si ricarica da sola.
-const CACHE = 'spesa-836ee200ef';
+const CACHE = 'spesa-e9ee4bb6c0';
 const FILE = ["./","config.js","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/icon.svg","index.html","js/chunk-JQFVWNH5.js","js/main.js","js/store-VRFZLTZD.js","manifest.webmanifest","style.css"];
 
 self.addEventListener('install', (e) => {
