@@ -9,8 +9,8 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="style.css?v=9c28e6cfe0">
-  <script src="config.js?v=9c28e6cfe0"></script>
+  <link rel="stylesheet" href="style.css?v=836ee200ef">
+  <script src="config.js?v=836ee200ef"></script>
 </head>
 <body>
   <!-- Accesso -->
@@ -36,6 +36,7 @@
       </div>
       <div class="top-azioni">
         <button id="modo-spesa" class="btn-spesa" aria-pressed="false" title="Modalità spesa: schermo sempre acceso e pulsanti grandi">🛒<span>Al super</span></button>
+        <button id="offerte-btn" class="btn-offerte" aria-label="Offerte Coop" hidden>🏷️<span class="badge" hidden></span></button>
         <button id="avatar" class="avatar" aria-label="Menu">?</button>
       </div>
     </header>
@@ -124,8 +125,24 @@
     </div>
   </dialog>
 
+  <!-- Offerte del volantino Coop -->
+  <dialog id="offerte" class="sheet sheet-alto">
+    <div class="maniglia"></div>
+    <div class="off-testa">
+      <div>
+        <p class="menu-nome">🏷️ Offerte Coop Pontassieve</p>
+        <p id="off-titolo-sub" class="info"></p>
+      </div>
+      <button type="button" id="off-chiudi" class="off-x" aria-label="Chiudi">✕</button>
+    </div>
+    <input id="off-cerca" type="search" placeholder="Cerca nel volantino… (es. caffè)" aria-label="Cerca offerte" autocomplete="off">
+    <div id="off-filtri" class="chips reparti"></div>
+    <div id="off-lista" class="off-lista"></div>
+    <p class="off-nota">Dal volantino sul sito Coop Firenze, aggiornato ogni mattina. Prezzi e sconti letti in automatico: in negozio fa fede il cartellino.</p>
+  </dialog>
+
   <div id="toast" class="toast" role="status" hidden></div>
 
-  <script type="module" src="js/main.js?v=9c28e6cfe0"></script>
+  <script type="module" src="js/main.js?v=836ee200ef"></script>
 </body>
 </html>

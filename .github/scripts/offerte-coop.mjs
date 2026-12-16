@@ -30,13 +30,14 @@ async function scarica(percorso, tipo = 'json') {
 
 const STOP = [
   /^(NON )?SOCI$/, /^OPPURE$/, /^ORIGINE /, /^PIÙ VALORE/, /^ESCLUSIVA SOCI/, /^IN ESCLUSIVA/i, /^MAX \d/, /^PER CARTA SOCIO/,
-  /^DA NON PERDERE/, /^NUOVO$/, /^RACCOLTO$/, /^100% /, /^DAL \d/, /^(DAL|AL|FINO AL) /, /^(GENNAIO|FEBBRAIO|MARZO|APRILE|MAGGIO|GIUGNO|LUGLIO|AGOSTO|SETTEMBRE|OTTOBRE|NOVEMBRE|DICEMBRE)\b/,
+  /^DA NON PERDERE/, /^NUOVO$/, /^RACCOLTO$/, /^100% /, /^(DAL|AL|FINO AL) \d/, /^\*/, /^LOGO /, /^DISPONIBILI/, /^SE SEI SOCIO/, /^(GENNAIO|FEBBRAIO|MARZO|APRILE|MAGGIO|GIUGNO|LUGLIO|AGOSTO|SETTEMBRE|OTTOBRE|NOVEMBRE|DICEMBRE)\b/,
   /^UNA BUONA SPESA/, /^SOLO ALLA COOP/, /^OFFERTE VALIDE/, /^PUNTI$/, /^SPESA IN$/, /^CARTA$/, /^SE PAGHI/, /^OGNI \d/, /^RICETTA/, /^INGREDIENTI/,
-  /^SCONTO/, /^CONTO S/, /^TUTTO IL GUSTO/, /^PREZZO/, /^NOVITÀ$/, /^PROMO/, /^COLLEZIONA/, /^SENZA /, /^\d+$/, /^ALL'INTERNO/,
+  /^SCONTO/, /^CONTO S/, /^TUTTO IL GUSTO/, /^PREZZO/, /^NOVITÀ$/, /^PROMO/, /^COLLEZIONA/, /^\d+$/, /^ALL'INTERNO/,
 ];
 
 const pulisci = (s) => s
   .replace(/n\s?vece di i/g, 'invece di')
+  .replace(/^CONTO S (\d{1,2})%/, 'SCONTO -$1%')
   .replace(/‐�\s*/g, '-')
   .replace(/-(\d{2})\1%%/g, '-$1%') // "-3030%%" (doppione del PDF)
   .replace(/%%/g, '%')
@@ -68,15 +69,19 @@ export function leggiOfferte(testo) {
   let ultimaEraNome = false;
 
   const chiudi = () => {
-    if (cur && cur.nome.length && (cur.prezzo || cur.sconto)) {
+    if (cur && !cur.prezzo && cur.prezzoKg) { cur.prezzo = cur.prezzoKg.p; cur.unita = 'al ' + cur.prezzoKg.u; }
+    if (cur && cur.nome.length && (cur.prezzo || cur.sconto) && !(cur.prezzo > 60)) {
       const nomeRighe = cur.nome.slice(-4);
+      const alKg = cur.unita === 'al kg' || cur.unita === 'al litro';
+      const calcolato = cur.prezzo && cur.prezzoPieno && alKg === !!cur.pienoAlKg
+        ? Math.round((1 - cur.prezzo / cur.prezzoPieno) * 100) : null;
       offerte.push({
         nome: capitalizza(nomeRighe.join(' ')),
         formato: cur.formato || '',
         prezzo: cur.prezzo || null,
         prezzoPieno: cur.prezzoPieno || null,
         unita: cur.unita || '',
-        sconto: cur.sconto || (cur.prezzo && cur.prezzoPieno ? Math.round((1 - cur.prezzo / cur.prezzoPieno) * 100) : null),
+        sconto: cur.sconto || (calcolato > 0 && calcolato < 90 ? calcolato : null),
         soloSoci: !!cur.soloSoci,
       });
     }
@@ -95,19 +100,18 @@ export function leggiOfferte(testo) {
     if (/^(SOCI|ESCLUSIVA SOCI|IN ESCLUSIVA PER I SOCI)/i.test(riga) && !cur.prezzo) cur.soloSoci = true;
     if (!cur.formato && !cur.prezzo && eDettaglio(riga)) { cur.formato = riga.replace(/\s*-\s*$/, ''); continue; }
     const pieno = riga.match(/invece di € ?(\d+(?:[.,]\d+)?)/);
-    if (pieno && !cur.prezzoPieno) cur.prezzoPieno = numero(pieno[1]);
+    if (pieno && !cur.prezzoPieno) { cur.prezzoPieno = numero(pieno[1]); cur.pienoAlKg = /al (kg|litro)/.test(riga); }
     const sconto = riga.match(/-\s?(\d{1,2})%/);
     if (sconto && !cur.sconto) cur.sconto = Number(sconto[1]);
-    if (!pieno && !cur.prezzo) {
-      // primo prezzo "vero": non al kg / al litro
-      const p = riga.match(/^€ ?(\d+(?:,\d+)?)(?:\s*(a conf\.|cad\.))?(?!.*\bal (kg|litro))/);
-      if (p) { cur.prezzo = numero(p[1]); cur.unita = p[2] ? (p[2] === 'cad.' ? 'cad.' : 'a conf.') : ''; }
-      else {
-        const kg = riga.match(/^€ ?(\d+(?:,\d+)?) al (kg|litro)$/);
-        if (kg && !cur.prezzoKg) cur.prezzoKg = { p: numero(kg[1]), u: kg[2] };
-      }
-    }
-    if (!cur.prezzo && cur.prezzoKg && cur.prezzoPieno) { cur.prezzo = cur.prezzoKg.p; cur.unita = 'al ' + cur.prezzoKg.u; }
+    // "-50% € 19,50": il prezzo scontato segue la percentuale, quello di prima era il pieno
+    const dopo = riga.match(/-\s?\d{1,2}% € ?(\d+,\d{2})/);
+    if (dopo && cur.prezzo && !cur.prezzoPieno) { cur.prezzoPieno = cur.prezzo; cur.prezzo = numero(dopo[1]); cur.unita = ''; continue; }
+    if (pieno || cur.prezzo) continue;
+    const kg = riga.match(/^€ ?(\d+(?:,\d+)?) al (kg|litro)$/);
+    if (kg) { if (!cur.prezzoKg) cur.prezzoKg = { p: numero(kg[1]), u: kg[2] }; continue; }
+    // primo prezzo "vero" (a confezione o al pezzo)
+    const p = riga.match(/^€ ?(\d+(?:,\d{1,2})?)(?!\d)(?:\s*(a conf\.|cad\.))?/);
+    if (p) { cur.prezzo = numero(p[1]); cur.unita = p[2] || ''; }
   }
   chiudi();
 

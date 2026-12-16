@@ -1,0 +1,34 @@
+# Ogni mattina legge il volantino Coop Firenze del negozio di Pontassieve
+# e aggiorna offerte.json, che l'app mostra nel pannello 🏷️ "Offerte Coop".
+# Si può lanciare anche a mano: scheda Actions → Offerte Coop → Run workflow.
+name: Offerte Coop
+on:
+  schedule:
+    - cron: '17 5 * * *' # 6:17 ora italiana (7:17 con l'ora legale)
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: offerte-coop
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Legge il volantino
+        run: node .github/scripts/offerte-coop.mjs offerte.json
+      - name: Pubblica se è cambiato
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add offerte.json
+          if git diff --cached --quiet; then echo "Offerte invariate"; exit 0; fi
+          git config user.name "offerte-coop[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Offerte Coop aggiornate"
+          git push
+          # le modifiche fatte da un'azione non sempre rimettono online il sito: lo chiedo esplicitamente
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
