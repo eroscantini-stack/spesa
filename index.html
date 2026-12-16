@@ -9,8 +9,8 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="style.css?v=89402e019a">
-  <script src="config.js?v=89402e019a"></script>
+  <link rel="stylesheet" href="style.css?v=798428316d">
+  <script src="config.js?v=798428316d"></script>
 </head>
 <body>
   <!-- Accesso -->
@@ -64,6 +64,23 @@
       <div class="maniglia"></div>
       <label class="etichetta" for="mod-nome">Articolo</label>
       <input id="mod-nome" type="text" maxlength="80" required>
+      <div class="riga-qta">
+        <span class="etichetta">Quantità</span>
+        <div class="stepper">
+          <button type="button" id="mod-meno" aria-label="Meno">−</button>
+          <span id="mod-qta">1</span>
+          <button type="button" id="mod-piu" aria-label="Più">+</button>
+        </div>
+      </div>
+      <label class="etichetta" for="mod-nota">Nota</label>
+      <input id="mod-nota" type="text" maxlength="60" placeholder="es. senza lattosio, marca…">
+      <div id="mod-note-rapide" class="chips note-rapide">
+        <button type="button" data-nota="senza lattosio">senza lattosio</button>
+        <button type="button" data-nota="bio">bio</button>
+        <button type="button" data-nota="integrale">integrale</button>
+        <button type="button" data-nota="in offerta">in offerta</button>
+        <button type="button" data-nota="formato grande">formato grande</button>
+      </div>
       <p class="etichetta">Reparto</p>
       <div id="mod-reparti" class="griglia-reparti"></div>
       <p id="mod-info" class="info"></p>
@@ -101,6 +118,6 @@
 
   <div id="toast" class="toast" role="status" hidden></div>
 
-  <script type="module" src="js/main.js?v=89402e019a"></script>
+  <script type="module" src="js/main.js?v=798428316d"></script>
 </body>
 </html>

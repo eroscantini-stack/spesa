@@ -239,11 +239,11 @@ ul { list-style: none; margin: 0; padding: 0 0 6px; }
 .sheet::backdrop { background: rgba(0, 0, 0, .45); }
 .maniglia { width: 40px; height: 5px; border-radius: 3px; background: var(--bordo); margin: 0 auto 14px; }
 .etichetta { display: block; font-size: 13px; font-weight: 600; color: var(--tenue); margin: 8px 0 8px; }
-#mod-nome {
+#mod-nome, #mod-nota {
   width: 100%; height: 52px; border-radius: 14px; border: 1px solid var(--bordo); background: var(--card-2);
   color: var(--testo); font-size: 17px; padding: 0 14px; outline: 0;
 }
-#mod-nome:focus { border-color: var(--accento); }
+#mod-nome:focus, #mod-nota:focus { border-color: var(--accento); }
 .griglia-reparti { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
 .griglia-reparti button {
   display: flex; align-items: center; gap: 8px; height: 48px; padding: 0 12px; border-radius: 14px;
@@ -289,3 +289,26 @@ body.scrivendo .toast { bottom: calc(var(--barra-h) + 80px); }
 #suggerimenti button.via { transform: scale(.6); opacity: 0; }
 body.con-chips #app { padding-bottom: calc(var(--barra-h) + 90px + env(safe-area-inset-bottom)); }
 body.con-chips .toast { bottom: calc(var(--barra-h) + 76px + env(safe-area-inset-bottom)); }
+
+/* Quantità, note e autore */
+.nome { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
+.riga-nome { display: inline-flex; align-items: baseline; gap: 8px; justify-content: flex-end; flex-wrap: wrap; }
+.qta {
+  font-size: 13px; font-weight: 800; padding: 2px 8px; border-radius: 10px; letter-spacing: .02em;
+  background: color-mix(in srgb, var(--c, var(--accento)) 20%, transparent); color: var(--c, var(--accento));
+}
+.nota { font-size: 13px; color: var(--tenue); font-style: italic; line-height: 1.25; }
+.art.fatto .qta { opacity: .5; }
+.da.mio { background: color-mix(in srgb, var(--accento) 22%, transparent); color: var(--accento); }
+.da.altro-autore { background: color-mix(in srgb, #f783ac 22%, transparent); color: #f783ac; }
+.art.premuto .tocca { background: var(--card-2); transform: scale(.985); transition: transform .1s; }
+.tocca { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.riga-qta { display: flex; align-items: center; justify-content: space-between; margin-top: 10px; }
+.riga-qta .etichetta { margin: 0; }
+.stepper { display: flex; align-items: center; gap: 4px; background: var(--card-2); border-radius: 14px; padding: 4px; }
+.stepper button { width: 44px; height: 40px; border-radius: 10px; font-size: 22px; font-weight: 600; background: var(--card); }
+.stepper button:active { transform: scale(.94); }
+#mod-qta { min-width: 36px; text-align: center; font-size: 18px; font-weight: 700; }
+.note-rapide { padding-top: 8px; }
+.note-rapide button { height: 32px; font-size: 13px; padding: 0 12px; box-shadow: none; }
+.sheet { max-height: 92dvh; overflow-y: auto; }
