@@ -9,8 +9,8 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="style.css?v=a56b1571af">
-  <script src="config.js?v=a56b1571af"></script>
+  <link rel="stylesheet" href="style.css?v=246ac41956">
+  <script src="config.js?v=246ac41956"></script>
 </head>
 <body>
   <!-- Accesso -->
@@ -109,24 +109,47 @@
       <button type="button" id="installa" class="primario" hidden>📲 Installa sul telefono</button>
       <button type="button" id="suoni" class="secondario">🔊 Suoni attivi</button>
       <button type="button" id="vibrazione" class="secondario">📳 Vibrazione attiva</button>
-      <button type="button" id="ordine-apri" class="secondario">🧭 Ordine dei reparti</button>
+      <button type="button" id="ordine-apri" class="secondario">🧭 Reparti</button>
       <button type="button" id="svuota-abituali" class="secondario">⭐ Svuota gli abituali</button>
       <button type="button" id="esci" class="secondario">Esci</button>
       <button type="button" id="menu-chiudi" class="secondario">Chiudi</button>
     </div>
   </dialog>
 
-  <!-- Ordine dei reparti -->
-  <dialog id="ordine" class="sheet">
+  <!-- Reparti -->
+  <dialog id="reparti" class="sheet">
     <div class="maniglia"></div>
-    <p class="menu-nome">🧭 Ordine dei reparti</p>
-    <p class="info">Mettili nell'ordine in cui li trovi in negozio: la lista seguirà questo giro, per tutti e due.</p>
-    <ol id="ordine-lista" class="ordine-lista"></ol>
-    <button type="button" id="ordine-predefinito" class="link-tenue">Ripristina l'ordine predefinito</button>
+    <p class="menu-nome">🧭 Reparti</p>
+    <p class="info">Mettili nell'ordine del tuo negozio con le frecce. Tocca un reparto per cambiargli nome, icona o colore, o per eliminarlo. Vale per tutti e due.</p>
+    <p id="reparti-avviso" class="banner" hidden>Per condividere i reparti con Ilenia serve pubblicare le regole Firestore nuove. Intanto si salvano su questo telefono.</p>
+    <ol id="reparti-lista" class="ordine-lista"></ol>
+    <div id="reparti-mancanti" class="chips reparti rimetti" hidden></div>
+    <button type="button" id="rep-nuovo" class="secondario largo">＋ Nuovo reparto</button>
+    <button type="button" id="reparti-predefiniti" class="link-tenue">Torna ai reparti predefiniti</button>
     <div class="azioni">
-      <button type="button" id="ordine-annulla" class="secondario">Annulla</button>
-      <button type="button" id="ordine-salva" class="primario">Salva</button>
+      <button type="button" id="reparti-annulla" class="secondario">Annulla</button>
+      <button type="button" id="reparti-salva" class="primario">Salva</button>
     </div>
+  </dialog>
+
+  <!-- Un reparto -->
+  <dialog id="rep-edit" class="sheet">
+    <form id="rep-form">
+      <div class="maniglia"></div>
+      <p id="rep-titolo" class="menu-nome">Reparto</p>
+      <label class="etichetta" for="rep-nome">Nome</label>
+      <input id="rep-nome" type="text" maxlength="30" placeholder="es. Animali, Bimbi, Enoteca…" autocomplete="off">
+      <p class="etichetta">Icona</p>
+      <div id="rep-icone" class="griglia-icone"></div>
+      <p class="etichetta">Colore</p>
+      <div id="rep-colori" class="griglia-colori"></div>
+      <p id="rep-info" class="info"></p>
+      <div class="azioni">
+        <button type="button" id="rep-elimina" class="pericolo">Elimina</button>
+        <button type="button" id="rep-annulla" class="secondario">Annulla</button>
+        <button type="submit" class="primario">Fatto</button>
+      </div>
+    </form>
   </dialog>
 
  <!-- Conferma -->
@@ -158,6 +181,6 @@
 
   <div id="toast" class="toast" role="status" hidden></div>
 
-  <script type="module" src="js/main.js?v=a56b1571af"></script>
+  <script type="module" src="js/main.js?v=246ac41956"></script>
 </body>
 </html>
