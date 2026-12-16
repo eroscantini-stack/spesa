@@ -339,3 +339,56 @@ html, body { overflow-x: clip; }
 .mic { background: color-mix(in srgb, var(--accento) 18%, var(--card-2)); color: var(--accento); }
 .mic.ascolto { background: #ff6b6b; color: #fff; animation: ascolto 1.1s ease-in-out infinite; }
 @keyframes ascolto { 0%, 100% { box-shadow: 0 0 0 0 rgba(255, 107, 107, .55); } 50% { box-shadow: 0 0 0 10px rgba(255, 107, 107, 0); } }
+
+/* ---------- Offerte Coop ---------- */
+.btn-offerte {
+  position: relative; width: 44px; height: 40px; border-radius: 20px; font-size: 19px;
+  background: var(--card); border: 1px solid var(--bordo); transition: transform .1s;
+}
+.btn-offerte:active { transform: scale(.95); }
+.btn-offerte .badge {
+  position: absolute; top: -5px; right: -5px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 10px;
+  background: #ff6b6b; color: #fff; font-size: 11px; font-weight: 800; display: grid; place-items: center;
+  box-shadow: 0 0 0 2px var(--bg);
+}
+.btn-offerte .badge[hidden] { display: none; }
+.sheet-alto { height: 92dvh; display: flex; flex-direction: column; overflow: hidden; }
+.sheet-alto:not([open]) { display: none; }
+.off-testa { display: flex; align-items: flex-start; gap: 10px; }
+.off-testa > div { flex: 1; min-width: 0; }
+.off-testa .info { margin: 4px 0 10px; }
+.off-x { width: 40px; height: 40px; border-radius: 50%; background: var(--card-2); color: var(--tenue); font-size: 16px; flex: none; }
+#off-cerca {
+  width: 100%; height: 46px; border-radius: 14px; border: 1.5px solid var(--bordo); background: var(--card-2);
+  color: var(--testo); font-size: 16px; padding: 0 14px; outline: none; margin-bottom: 10px;
+}
+#off-cerca:focus { border-color: var(--accento); }
+#off-filtri { flex: none; }
+#off-filtri button { height: 34px; font-size: 14px; padding: 0 12px; box-shadow: none; }
+.off-lista { flex: 1; overflow-y: auto; margin: 0 -18px; padding: 0 12px; overscroll-behavior: contain; }
+.off-gruppo { background: var(--bg); border: 1px solid var(--bordo); border-radius: var(--raggio); margin: 0 0 12px; overflow: hidden; }
+.off-gruppo h3 {
+  display: flex; align-items: center; gap: 8px; margin: 0; padding: 12px 14px 6px;
+  font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--c);
+}
+.off-gruppo ul { list-style: none; margin: 0; padding: 0; }
+.off { display: flex; align-items: center; gap: 10px; padding: 10px 10px 10px 14px; position: relative; }
+.off + .off::before { content: ""; position: absolute; top: 0; left: 14px; right: 14px; height: 1px; background: var(--bordo); }
+.off-testo { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.off-nome { font-size: 15.5px; line-height: 1.25; }
+.off-dett { font-size: 12.5px; color: var(--tenue); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.off-cifre { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; text-align: right; }
+.off-prezzo { font-weight: 800; font-size: 15px; white-space: nowrap; }
+.off-prezzo small { font-weight: 600; font-size: 11px; color: var(--tenue); }
+.off-cifre s { font-size: 12px; color: var(--tenue); }
+.off-sconto { font-size: 12px; font-weight: 800; padding: 2px 7px; border-radius: 8px; background: color-mix(in srgb, #fab005 22%, transparent); color: #f59f00; }
+.off-sconto.top { background: #ff6b6b; color: #fff; }
+.off-add {
+  flex: none; width: 44px; height: 44px; border-radius: 50%; font-size: 24px; font-weight: 600;
+  background: color-mix(in srgb, var(--accento) 18%, var(--card-2)); color: var(--accento); transition: transform .12s;
+}
+.off-add:active { transform: scale(.9); }
+.off.presa .off-add { background: var(--accento); color: var(--accento-testo); font-size: 18px; }
+.off.presa .off-nome { color: var(--tenue); }
+.off-vuoto { text-align: center; color: var(--tenue); padding: 40px 20px; }
+.off-nota { flex: none; font-size: 11.5px; color: var(--tenue); margin: 8px 0 0; line-height: 1.4; }

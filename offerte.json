@@ -1,0 +1,2498 @@
+{
+ "negozio": "PONTASSIEVE",
+ "aggiornato": "2026-12-16T14:15:35.390Z",
+ "volantini": [
+  {
+   "titolo": "Volantino Coop.fi",
+   "dal": "2026-12-17T00:01:00.000+01:00",
+   "al": "2026-12-24T23:59:00.000+01:00",
+   "offerte": [
+    {
+     "nome": "Gamberi argentini arbi",
+     "formato": "",
+     "prezzo": 19.5,
+     "prezzoPieno": 39,
+     "unita": "",
+     "sconto": 50,
+     "soloSoci": true
+    },
+    {
+     "nome": "Olio extra vergine di oliva fior fiore coop",
+     "formato": "5 litri",
+     "prezzo": 23.9,
+     "prezzoPieno": 42,
+     "unita": "",
+     "sconto": 43,
+     "soloSoci": false
+    },
+    {
+     "nome": "Pandoro o panettone maina",
+     "formato": "1 kg",
+     "prezzo": 5.75,
+     "prezzoPieno": 19.98,
+     "unita": "",
+     "sconto": 50,
+     "soloSoci": false
+    },
+    {
+     "nome": "Stella di natale",
+     "formato": "Vaso Ø 25 cm - rossa, bianca.",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 70,
+     "soloSoci": false
+    },
+    {
+     "nome": "Arance tarocco coop",
+     "formato": "conf. da 2 kg",
+     "prezzo": 2.76,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Arancia bionda rosaria",
+     "formato": "conf. da 1,5 kg",
+     "prezzo": 2.22,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Lattuga folìa dimmidisì",
+     "formato": "90 g - delicata rossa,",
+     "prezzo": 1.28,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Finocchi coop",
+     "formato": "",
+     "prezzo": 1.98,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Funghi champignon bianchi",
+     "formato": "conf. da 500 g",
+     "prezzo": 1.48,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Mele golden val di non dop melinda",
+     "formato": "conf. da 2,3 kg",
+     "prezzo": 2.95,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Limone di siracusa igp",
+     "formato": "conf. da 1 kg",
+     "prezzo": 1.48,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Patate iodì pizzoli",
+     "formato": "conf. da 1,5 kg",
+     "prezzo": 2.22,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Preparato per polenta borghini",
+     "formato": "500 g - al tartufo,",
+     "prezzo": 2.98,
+     "prezzoPieno": 3.78,
+     "unita": "a conf.",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Noci sgusciate dream fruits",
+     "formato": "250 g",
+     "prezzo": 4.38,
+     "prezzoPieno": 5.48,
+     "unita": "a conf.",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Mix frutta secca e disidratata snack fatina",
+     "formato": "150 g - vari tipi",
+     "prezzo": 2.38,
+     "prezzoPieno": 2.98,
+     "unita": "a conf.",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Tris di olive condite le ideali salviani",
+     "formato": "750 g",
+     "prezzo": 3.98,
+     "prezzoPieno": 4.98,
+     "unita": "a conf.",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Datteri medjoul noberasco",
+     "formato": "200 g",
+     "prezzo": 3.78,
+     "prezzoPieno": 4.78,
+     "unita": "a conf.",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Mandarino nova coop",
+     "formato": "conf. da 1,5 kg",
+     "prezzo": 1.98,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Purè fresco dimmidisì",
+     "formato": "450 g",
+     "prezzo": 1.98,
+     "prezzoPieno": 2.68,
+     "unita": "a conf.",
+     "sconto": 25,
+     "soloSoci": false
+    },
+    {
+     "nome": "Verdure cotte al naturale fior fiore coop",
+     "formato": "2x150 g - vari tipi",
+     "prezzo": 2.58,
+     "prezzoPieno": 3.28,
+     "unita": "a conf.",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Carta delle insalate bonduelle",
+     "formato": "200 g - ricetta vivace, ricetta deliziosa,",
+     "prezzo": 1.28,
+     "prezzoPieno": 1.75,
+     "unita": "a conf.",
+     "sconto": 27,
+     "soloSoci": false
+    },
+    {
+     "nome": "Panforte tondo banco del gusto",
+     "formato": "180 g",
+     "prezzo": 2.78,
+     "prezzoPieno": 3.98,
+     "unita": "a conf.",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Tiramisù",
+     "formato": "",
+     "prezzo": 15.1,
+     "prezzoPieno": 18.9,
+     "unita": "al kg",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Mini croissant prosciutto e formaggio",
+     "formato": "",
+     "prezzo": 14.3,
+     "prezzoPieno": 17.9,
+     "unita": "al kg",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Focaccina multicereali cerealia",
+     "formato": "100 g",
+     "prezzo": 0.96,
+     "prezzoPieno": 1.2,
+     "unita": "a conf.",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Panini mignon cerealia",
+     "formato": "x8 - 180 g",
+     "prezzo": 1.68,
+     "prezzoPieno": 2.1,
+     "unita": "a conf.",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Insalata di mare",
+     "formato": "300 g - in olio",
+     "prezzo": 5.25,
+     "prezzoPieno": 7.5,
+     "unita": "a conf.",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Alici marinate",
+     "formato": "300 g - in olio",
+     "prezzo": 4.55,
+     "prezzoPieno": 6.5,
+     "unita": "a conf.",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Ricotta di pecora la pec",
+     "formato": "",
+     "prezzo": 7.9,
+     "prezzoPieno": 10.39,
+     "unita": "al kg",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Asiago dop",
+     "formato": "",
+     "prezzo": 8.9,
+     "prezzoPieno": 11.9,
+     "unita": "al kg",
+     "sconto": 25,
+     "soloSoci": false
+    },
+    {
+     "nome": "Pecorino di pienza putzulu",
+     "formato": "",
+     "prezzo": 19.9,
+     "prezzoPieno": 24.9,
+     "unita": "al kg",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Prosciutto di carpegna dop",
+     "formato": "",
+     "prezzo": 28.9,
+     "prezzoPieno": 36.5,
+     "unita": "al kg",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Prosciutto cotto alta qualità gran tenerone",
+     "formato": "",
+     "prezzo": 16.9,
+     "prezzoPieno": 22.9,
+     "unita": "al kg",
+     "sconto": 26,
+     "soloSoci": false
+    },
+    {
+     "nome": "Lasagne i medicei",
+     "formato": "800 g circa",
+     "prezzo": 8.5,
+     "prezzoPieno": 10.9,
+     "unita": "al kg",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Insalata russa",
+     "formato": "650 g circa",
+     "prezzo": 7.9,
+     "prezzoPieno": 9.9,
+     "unita": "al kg",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Cestino aspic",
+     "formato": "x2 - 200 g",
+     "prezzo": 4.19,
+     "prezzoPieno": 5.3,
+     "unita": "a conf.",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Patè alla milanese",
+     "formato": "",
+     "prezzo": 16.7,
+     "prezzoPieno": 20.9,
+     "unita": "al kg",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Cappone busto fior fiore coop",
+     "formato": "",
+     "prezzo": 8.06,
+     "prezzoPieno": 11.52,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Bollito misto con cappone e odori",
+     "formato": "",
+     "prezzo": 9.94,
+     "prezzoPieno": 14.2,
+     "unita": "al kg",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "La battuta di fassone piemontese",
+     "formato": "200 g - classica",
+     "prezzo": 5.12,
+     "prezzoPieno": 6.4,
+     "unita": "a conf.",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Branzino allevato croazia",
+     "formato": "",
+     "prezzo": 13.52,
+     "prezzoPieno": 16.9,
+     "unita": "al kg",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Filetti di baccalà bagnati",
+     "formato": "",
+     "prezzo": 21.52,
+     "prezzoPieno": 26.9,
+     "unita": "al kg",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Filetto di pesce spada",
+     "formato": "",
+     "prezzo": 18.32,
+     "prezzoPieno": 22.9,
+     "unita": "al kg",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Rosetta, scannello",
+     "formato": "",
+     "prezzo": 13.9,
+     "prezzoPieno": null,
+     "unita": "al kg",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Medaglioni con scampi pastificio maremmano",
+     "formato": "500 g",
+     "prezzo": 3.46,
+     "prezzoPieno": 4.95,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Le zuppe la valle degli orti frosta",
+     "formato": "450 g - funghi e patate,",
+     "prezzo": 2.44,
+     "prezzoPieno": 3.49,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Gamberi sgusciati arbi",
+     "formato": "400 g",
+     "prezzo": 4.59,
+     "prezzoPieno": 6.56,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Condiscoglio sugo pronto ai frutti di mare arbi",
+     "formato": "450 g - classico, al pomodoro",
+     "prezzo": 2.93,
+     "prezzoPieno": 4.89,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Mazzancolle tropicali gustini’s mittico",
+     "formato": "200 g - impanate panko",
+     "prezzo": 2.61,
+     "prezzoPieno": 4.35,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Patatine patasnella pizzoli",
+     "formato": "500 g - x air fryer",
+     "prezzo": 1.75,
+     "prezzoPieno": 2.51,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Le patatine originali mccain",
+     "formato": "1,04 kg",
+     "prezzo": 2.06,
+     "prezzoPieno": 2.95,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Aranghiotti brocchetta",
+     "formato": "x4 - 320 g - ragù, prosciutto",
+     "prezzo": 2.76,
+     "prezzoPieno": 4.6,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Misto di funghi versilfood",
+     "formato": "1 kg - con porcini",
+     "prezzo": 2.31,
+     "prezzoPieno": 3.85,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Mini involtini primavera mulan",
+     "formato": "300 g - vegetariano",
+     "prezzo": 2.73,
+     "prezzoPieno": 3.9,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Spinaci cubello foglia più orogel",
+     "formato": "900 g",
+     "prezzo": 2.17,
+     "prezzoPieno": 3.1,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Insalata russa orogel",
+     "formato": "450 g - verdure miste",
+     "prezzo": 0.97,
+     "prezzoPieno": 1.39,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Pizze la numero uno italpizza",
+     "formato": "435 g - margherita, bufala",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea sofficini findus",
+     "formato": "x4 - 250 g - vari tipi",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Mascarpone santa lucia galbani",
+     "formato": "500 g",
+     "prezzo": 2.79,
+     "prezzoPieno": 4.95,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Philadelphia",
+     "formato": "350 g - original",
+     "prezzo": 1.88,
+     "prezzoPieno": 3.14,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea gelati barattolino delizioso sammontana",
+     "formato": "500 g - vari gusti",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Gelato carte d’or algida",
+     "formato": "500 g - panna, la crema",
+     "prezzo": 2.37,
+     "prezzoPieno": 3.39,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Latte uht alta digeribilità zymil parmalat",
+     "formato": "1 litro - senza lattosio",
+     "prezzo": 1.25,
+     "prezzoPieno": 1.79,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Latte uht a lunga conservazione bontà leggera granarolo",
+     "formato": "1 litro - con solo 1,2% di grassi",
+     "prezzo": 0.9,
+     "prezzoPieno": 1.53,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Yogurt greco mevgal",
+     "formato": "500 g - extra - 10% intero, 0% magro",
+     "prezzo": 2.47,
+     "prezzoPieno": 3.8,
+     "unita": "",
+     "sconto": 35,
+     "soloSoci": false
+    },
+    {
+     "nome": "Burro parmareggio granterre",
+     "formato": "200 g",
+     "prezzo": 1.49,
+     "prezzoPieno": 2.49,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Pisellini primavera",
+     "formato": "700 g",
+     "prezzo": 2.71,
+     "prezzoPieno": 4.53,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "4 fiori di merluzzo",
+     "formato": "300 g",
+     "prezzo": 4.48,
+     "prezzoPieno": 6.4,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "2 croccole",
+     "formato": "216 g - le originali,",
+     "prezzo": 2.08,
+     "prezzoPieno": 2.98,
+     "unita": "a conf.",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Filetti di merluzzo gratinati",
+     "formato": "x2 - 380 g",
+     "prezzo": 2.79,
+     "prezzoPieno": 3.99,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "La robiola osella fattorie osella",
+     "formato": "2x100 g",
+     "prezzo": 1.61,
+     "prezzoPieno": 2.69,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Stracchino invernizzina invernizzi",
+     "formato": "200 g - 100% latte italiano",
+     "prezzo": 1.6,
+     "prezzoPieno": 2.29,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Ricotta santa lucia galbani",
+     "formato": "450 g - maxi formato",
+     "prezzo": 1.15,
+     "prezzoPieno": 1.78,
+     "unita": "",
+     "sconto": 35,
+     "soloSoci": false
+    },
+    {
+     "nome": "Mozzarella di latte di bufala vallelata",
+     "formato": "3x100 g",
+     "prezzo": 3.49,
+     "prezzoPieno": 4.99,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Mozzarella fior di latte vallelata",
+     "formato": "3x125 g",
+     "prezzo": 2.72,
+     "prezzoPieno": 3.89,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Formaggio provolone auricchio",
+     "formato": "200 g - piccante",
+     "prezzo": 2.23,
+     "prezzoPieno": 3.19,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Camoscio d’oro",
+     "formato": "200 g",
+     "prezzo": 1.86,
+     "prezzoPieno": 2.49,
+     "unita": "",
+     "sconto": 25,
+     "soloSoci": false
+    },
+    {
+     "nome": "Sottilette le originali",
+     "formato": "x14 - 400 g - classiche",
+     "prezzo": 1.77,
+     "prezzoPieno": 2.95,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea salumi affettati snello rovagnati",
+     "formato": "100 g - fesa di tacchino al forno,",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Salumi affettati crudodolce e parmacotto",
+     "formato": "120 g - prosciutto crudo stagionato crudodolce",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 50,
+     "soloSoci": false
+    },
+    {
+     "nome": "Il cotechino fini",
+     "formato": "500 g - 100% italiano",
+     "prezzo": 3.64,
+     "prezzoPieno": 7.29,
+     "unita": "",
+     "sconto": 50,
+     "soloSoci": false
+    },
+    {
+     "nome": "Insalata di mare medusa",
+     "formato": "550 g",
+     "prezzo": 5.69,
+     "prezzoPieno": 9.49,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea gran mix e grana padano grattugiato ferrari",
+     "formato": "vari tipi e grammature",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Base fresca sfoglia buitoni",
+     "formato": "230 g - rotonda",
+     "prezzo": 0.99,
+     "prezzoPieno": 1.65,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Pancetta a cubetti negroni",
+     "formato": "90 g - dolce, affumicata",
+     "prezzo": 0.77,
+     "prezzoPieno": 1.29,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Lasagne fresche all’uovo sfogliavelo giovanni rana",
+     "formato": "250 g",
+     "prezzo": 1.3,
+     "prezzoPieno": 2.18,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Pasta fresca all’uovo giovanni rana",
+     "formato": "900 g - lasagne alla Bolognese",
+     "prezzo": 6.99,
+     "prezzoPieno": 9.99,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea pasta fresca ripiena duetto, sfogliavelo e oro rosso giovanni rana",
+     "formato": "250 g - vari tipi",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Pesto fresco giovanni rana",
+     "formato": "140 g, 130 g - vari tipi",
+     "prezzo": 1.42,
+     "prezzoPieno": 2.38,
+     "unita": "cad.",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Passata di datterini bio petti",
+     "formato": "350 g - il sublime, il fino",
+     "prezzo": 1.32,
+     "prezzoPieno": 1.89,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Passata di pomodoro pomì",
+     "formato": "700 g",
+     "prezzo": 0.89,
+     "prezzoPieno": 1.49,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea pasta bio senza glutine felicia",
+     "formato": "vari tipi e grammature",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Polenta valsugana",
+     "formato": "330 g - l’integrale",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Salsa pronta agromonte",
+     "formato": "330 g - vari tipi",
+     "prezzo": 1.17,
+     "prezzoPieno": 1.95,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Pesto biffi",
+     "formato": "190 g - lavorato a freddo",
+     "prezzo": 2.19,
+     "prezzoPieno": 3.13,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Pasta di semola di grano duro barilla",
+     "formato": "500 g - vari formati",
+     "prezzo": 0.66,
+     "prezzoPieno": 0.95,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Riso facile 10’ o oro classico riso scotti",
+     "formato": "1 kg",
+     "prezzo": 1.67,
+     "prezzoPieno": 3.35,
+     "unita": "cad.",
+     "sconto": 50,
+     "soloSoci": false
+    },
+    {
+     "nome": "Pasta all’uovo emiliane barilla",
+     "formato": "250 g - tagliatelle ruvide,",
+     "prezzo": 0.87,
+     "prezzoPieno": 1.25,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea ragù e sughi i toscanacci",
+     "formato": "180 g - vari tipi",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Crostino toscano o ragù di cinghiale cucina toscana",
+     "formato": "180 g",
+     "prezzo": 2.79,
+     "prezzoPieno": 3.99,
+     "unita": "cad.",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Purè di patate in fiocchi pfanni",
+     "formato": "300 g",
+     "prezzo": 1.95,
+     "prezzoPieno": 2.79,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Olio fritto libero! zucchi",
+     "formato": "1 litro",
+     "prezzo": 1.85,
+     "prezzoPieno": 3.09,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Olio extra vergine di oliva zucchi",
+     "formato": "1 litro",
+     "prezzo": 4.49,
+     "prezzoPieno": 6.49,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Tonno nostromo",
+     "formato": "4x70 g - all'olio di oliva",
+     "prezzo": 2.99,
+     "prezzoPieno": 5.39,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Filetti di tonno rio mare",
+     "formato": "250 g - lavorati a mano - all'olio di oliva,",
+     "prezzo": 3.99,
+     "prezzoPieno": 6.79,
+     "unita": "cad.",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Filetti di alici rizzoli",
+     "formato": "150 g - in olio 100% italiano",
+     "prezzo": 4.78,
+     "prezzoPieno": 7.98,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Cafupe antipasto piccante lusinghe inpa",
+     "formato": "280 g",
+     "prezzo": 1.53,
+     "prezzoPieno": 2.19,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea verdure sottolio grigliate specialità saclà",
+     "formato": "vari tipi e grammature",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Mayo originale top down heinz",
+     "formato": "395 g",
+     "prezzo": 1.68,
+     "prezzoPieno": 2.84,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Zafferano 3 cuochi",
+     "formato": "3x0,15 g",
+     "prezzo": 6,
+     "prezzoPieno": 3.99,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Maionese calvé",
+     "formato": "142 g - classica",
+     "prezzo": 0.9,
+     "prezzoPieno": 1.29,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Ragù o sugo barilla",
+     "formato": "300 g - vari tipi",
+     "prezzo": 1.48,
+     "prezzoPieno": 2.48,
+     "unita": "cad.",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Polpa di pomodoro mutti",
+     "formato": "2x400 g",
+     "prezzo": 1.29,
+     "prezzoPieno": 2.69,
+     "unita": "",
+     "sconto": 50,
+     "soloSoci": false
+    },
+    {
+     "nome": "Il mio dado star",
+     "formato": "x20 - 200 g - classico, vegetale",
+     "prezzo": 1.39,
+     "prezzoPieno": 1.99,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea prodotti gluten free bauli",
+     "formato": "vari tipi e grammature",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "American sandwich morato",
+     "formato": "600 g - integrale",
+     "prezzo": 1.25,
+     "prezzoPieno": 1.79,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Cracker riso su riso galbusera",
+     "formato": "380 g - doppia croccantezza",
+     "prezzo": 1.55,
+     "prezzoPieno": 1.94,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Patatine pringles",
+     "formato": "175 g - vari tipi",
+     "prezzo": 1.34,
+     "prezzoPieno": 2.24,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Biscotti krumiri bistefani",
+     "formato": "290 g - classici,",
+     "prezzo": 1.53,
+     "prezzoPieno": 2.19,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea biscotti pan di stelle, abbracci e ritornelli mulino bianco",
+     "formato": "700 g - abbracci, ritornelli, pan di stelle",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Plumcake mulino bianco",
+     "formato": "x10 - 330 g - classico",
+     "prezzo": 1.29,
+     "prezzoPieno": 1.85,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Crema spalmabile bio nocciolata rigoni di asiago",
+     "formato": "650 g - l'originale",
+     "prezzo": 6.39,
+     "prezzoPieno": 7.99,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Cereali cheerios nestlé",
+     "formato": "330 g - miele",
+     "prezzo": 1.75,
+     "prezzoPieno": 2.5,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Biscotto salute wamar",
+     "formato": "300 g",
+     "prezzo": 1.64,
+     "prezzoPieno": 2.35,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Fette dorate mulino bianco",
+     "formato": "x72 - 630 g",
+     "prezzo": 1.59,
+     "prezzoPieno": 1.99,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Confettura le conserve della nonna",
+     "formato": "330 g - ciliegia dell'Emilia Romagna,",
+     "prezzo": 2.02,
+     "prezzoPieno": 2.89,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Lievito vanigliato pane degli angeli paneangeli",
+     "formato": "",
+     "prezzo": 2.79,
+     "prezzoPieno": 3.99,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Pan carrè mulino bianco",
+     "formato": "285 g - ideali da tostare",
+     "prezzo": 0.58,
+     "prezzoPieno": 0.83,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Cappuccino nescafé",
+     "formato": "250 g - classico",
+     "prezzo": 3.91,
+     "prezzoPieno": 4.89,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Caffè in capsule espresso l’or",
+     "formato": "x30 - 156 g - compatibili Nespresso",
+     "prezzo": 6.99,
+     "prezzoPieno": 9.99,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea wafer loacker",
+     "formato": "vari tipi e grammature",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Nesquik nestlè",
+     "formato": "500 g - con vitamina D",
+     "prezzo": 3.96,
+     "prezzoPieno": 4.95,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Cantucci igp fiore",
+     "formato": "1 kg",
+     "prezzo": 5.99,
+     "prezzoPieno": 9.99,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Praline lindor lindt",
+     "formato": "200 g - vari tipi",
+     "prezzo": 5.99,
+     "prezzoPieno": 8.85,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Cioccolatini baci perugina",
+     "formato": "200 g, 150 g - vari tipi",
+     "prezzo": 5.48,
+     "prezzoPieno": 6.99,
+     "unita": "a conf.",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Caffè macinato lavazza",
+     "formato": "2x250 g - qualità rossa",
+     "prezzo": 6.21,
+     "prezzoPieno": 8.88,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Caffè in cialde espresso napoletano formula bar kimbo",
+     "formato": "x50 - 365 g - compostabili",
+     "prezzo": 6.09,
+     "prezzoPieno": 10.15,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Ricciarelli mandorla sapori",
+     "formato": "120 g - gusto classico",
+     "prezzo": 2.09,
+     "prezzoPieno": 2.99,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Cioccolato fondente extra gran blocco perugina",
+     "formato": "150 g - 50% cacao, 70% cacao",
+     "prezzo": 2.15,
+     "prezzoPieno": 2.69,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Spicchio di panforte di siena igp fiore",
+     "formato": "490 g",
+     "prezzo": 6.65,
+     "prezzoPieno": 9.5,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Ricciarelli di siena igp fiore",
+     "formato": "225 g",
+     "prezzo": 4.89,
+     "prezzoPieno": 6.99,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Praline di cioccolato witor’s",
+     "formato": "200 g - vari tipi",
+     "prezzo": 2.59,
+     "prezzoPieno": 3.75,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Praline di cioccolato novi",
+     "formato": "250 g - gran selezione",
+     "prezzo": 3.99,
+     "prezzoPieno": 5.89,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea bibite schweppes",
+     "formato": "1 litro - vari tipi",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Coca-cola",
+     "formato": "2x1,5 litri - original taste",
+     "prezzo": 2.39,
+     "prezzoPieno": 3.99,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Aperitivo italiano la gioiosa",
+     "formato": "75 cl - spritzzoso, hugo",
+     "prezzo": 3.39,
+     "prezzoPieno": 4.85,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Aperol",
+     "formato": "70 cl - ricetta originale",
+     "prezzo": 7.92,
+     "prezzoPieno": 9.9,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Aperitivo analcolico crodino",
+     "formato": "10x10 cl - ricetta originale",
+     "prezzo": 4.72,
+     "prezzoPieno": 5.9,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Birra super tennent’s",
+     "formato": "35,5 cl - stong lager",
+     "prezzo": 1.43,
+     "prezzoPieno": 1.79,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea birre leffe",
+     "formato": "75 cl - vari tipi",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Birra moretti",
+     "formato": "3x33 cl - ricetta originale",
+     "prezzo": 2.03,
+     "prezzoPieno": 2.9,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Birra birrificio angelo poretti",
+     "formato": "66 cl - 4 luppoli l'originale",
+     "prezzo": 0.84,
+     "prezzoPieno": 1.05,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Birra 8•6 bavaria",
+     "formato": "50 cl - original",
+     "prezzo": 1.19,
+     "prezzoPieno": 1.7,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Confezione regalo ferrero prestige",
+     "formato": "x21 - 246 g",
+     "prezzo": 9.47,
+     "prezzoPieno": 11.99,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Cioccolatini ferrero rocher",
+     "formato": "375 g",
+     "prezzo": 8.96,
+     "prezzoPieno": 12.99,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Bibita sanpellegrino",
+     "formato": "1,2 litri - vari tipi",
+     "prezzo": 0.93,
+     "prezzoPieno": 1.33,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "London dry gin tanqueray",
+     "formato": "70 cl",
+     "prezzo": 11.12,
+     "prezzoPieno": 13.9,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Whisky chivas regal",
+     "formato": "70 cl - invecchiato 12 anni",
+     "prezzo": 19.92,
+     "prezzoPieno": 24.9,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Whiskey tennessee jack daniel’s",
+     "formato": "70 cl - honey, apple",
+     "prezzo": 17.12,
+     "prezzoPieno": 21.4,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Limoncello tradizionale limoncè",
+     "formato": "50 cl",
+     "prezzo": 5.04,
+     "prezzoPieno": 6.3,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Liquore alle erbe vecchio amaro del capo",
+     "formato": "70 cl",
+     "prezzo": 9.19,
+     "prezzoPieno": 11.49,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Vecchia romagna",
+     "formato": "70 cl - etichetta nera",
+     "prezzo": 9.45,
+     "prezzoPieno": 13.5,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Amaro fernet-branca",
+     "formato": "70 cl",
+     "prezzo": 12.24,
+     "prezzoPieno": 15.3,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Vermouth martini",
+     "formato": "1 litro - rosso",
+     "prezzo": 7.52,
+     "prezzoPieno": 9.4,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Spumante rocca dei forti",
+     "formato": "75 cl - brut, dolce, rosè",
+     "prezzo": 2.37,
+     "prezzoPieno": 3.39,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Ferrari brut trento doc ferrari",
+     "formato": "75 cl - confezione regalo",
+     "prezzo": 9.9,
+     "prezzoPieno": 13.2,
+     "unita": "",
+     "sconto": 25,
+     "soloSoci": false
+    },
+    {
+     "nome": "Chianti classico docg riserva massovecchio melini",
+     "formato": "75 cl",
+     "prezzo": 8.05,
+     "prezzoPieno": 11.5,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Brunello di montalcino docg il grappolo",
+     "formato": "75 cl",
+     "prezzo": 20.93,
+     "prezzoPieno": 29.9,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Bolgheri rosso doc turaia",
+     "formato": "75 cl",
+     "prezzo": 10.49,
+     "prezzoPieno": 14.99,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Vino rosé toscana igt cala forte frescobaldi",
+     "formato": "75 cl",
+     "prezzo": 5.56,
+     "prezzoPieno": 7.95,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Conegliano valdobbiadene prosecco superiore docg carpenè-malvolti",
+     "formato": "75 cl - extra dry",
+     "prezzo": 6.93,
+     "prezzoPieno": 9.9,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Spumante asti docg fontanafredda",
+     "formato": "75 cl",
+     "prezzo": 5.24,
+     "prezzoPieno": 7.49,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea vaschette cuki",
+     "formato": "vari tipi e formati",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Detersivo in caps per lavastoviglie ultimate finish powerball",
+     "formato": "x102 - 1,435 kg - 3X potere pulente",
+     "prezzo": 14.68,
+     "prezzoPieno": 20.98,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Detersivo per lavastoviglie ultimate gel finish",
+     "formato": "120 lavaggi - 4x540 ml - fresh, limone",
+     "prezzo": 14.68,
+     "prezzoPieno": 20.98,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Dentifricio colgate",
+     "formato": "75 ml - maximum caries protection,",
+     "prezzo": 1.19,
+     "prezzoPieno": 1.99,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea dentifrici sensodyne",
+     "formato": "75 ml - vari tipi",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea prodotti per la cura del corpo intesa",
+     "formato": "vari tipi e formati",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Carta igienica carezza di latte tenderly",
+     "formato": "",
+     "prezzo": 3.49,
+     "prezzoPieno": 6.99,
+     "unita": "",
+     "sconto": 50,
+     "soloSoci": false
+    },
+    {
+     "nome": "Assorbenti lines seta ultra",
+     "formato": "",
+     "prezzo": 3.47,
+     "prezzoPieno": 4.97,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea alimenti per gatti gourmet gold purina",
+     "formato": "85 g - vari tipi",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea prodotti per la cura dei capelli elvive l’oréal",
+     "formato": "vari tipi e formati",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Detergente viakal",
+     "formato": "720 ml + 80* ml gratis,",
+     "prezzo": 2.52,
+     "prezzoPieno": 3.6,
+     "unita": "cad.",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Detergente pavimento fabuloso",
+     "formato": "950 ml - freschezza lavanda",
+     "prezzo": 1.51,
+     "prezzoPieno": 2.52,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Detersivo liquido per lavatrice pulito profondo dixan",
+     "formato": "19 lavaggi - 855 ml - classico, color",
+     "prezzo": 2.99,
+     "prezzoPieno": 5.99,
+     "unita": "",
+     "sconto": 50,
+     "soloSoci": false
+    },
+    {
+     "nome": "Ammorbidente concentrato coccolino",
+     "formato": "45 lavaggi - 952 ml - varie profumazioni",
+     "prezzo": 2.9,
+     "prezzoPieno": 4.15,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Pere decana",
+     "formato": "",
+     "prezzo": 3.28,
+     "prezzoPieno": null,
+     "unita": "al kg",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Filetto di suino in crosta salumificio sandri",
+     "formato": "",
+     "prezzo": 10.92,
+     "prezzoPieno": 15.6,
+     "unita": "al kg",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Fisarmonica frutti di bosco",
+     "formato": "200 g",
+     "prezzo": 2.99,
+     "prezzoPieno": 3.9,
+     "unita": "a conf.",
+     "sconto": 23,
+     "soloSoci": false
+    },
+    {
+     "nome": "Pecorino vecchio casolare",
+     "formato": "600 g circa",
+     "prezzo": 12.6,
+     "prezzoPieno": 18,
+     "unita": "al kg",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Pomodori pelati primetta",
+     "formato": "400 g",
+     "prezzo": 0.8,
+     "prezzoPieno": 1.15,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea prodotti granart",
+     "formato": "vari tipi e grammature",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Vino nobile di montepulciano docg tenute del cerro",
+     "formato": "75 cl",
+     "prezzo": 6.2,
+     "prezzoPieno": 12.4,
+     "unita": "",
+     "sconto": 50,
+     "soloSoci": false
+    },
+    {
+     "nome": "Rodrigo moro",
+     "formato": "x6 - 342 g - con farcitura",
+     "prezzo": 2.68,
+     "prezzoPieno": 3.84,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Cornetto semplice",
+     "formato": "x6 - 330 g",
+     "prezzo": 2.6,
+     "prezzoPieno": 3.72,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Induzione",
+     "formato": "",
+     "prezzo": 27.9,
+     "prezzoPieno": 53.9,
+     "unita": "",
+     "sconto": 48,
+     "soloSoci": false
+    },
+    {
+     "nome": "Dolcevita lupetto uomo o donna cotonella",
+     "formato": "",
+     "prezzo": 9.9,
+     "prezzoPieno": 19.9,
+     "unita": "",
+     "sconto": 50,
+     "soloSoci": false
+    },
+    {
+     "nome": "Plaid riscaldabile velvet squares imetec",
+     "formato": "",
+     "prezzo": 53.4,
+     "prezzoPieno": 84.9,
+     "unita": "",
+     "sconto": 37,
+     "soloSoci": false
+    },
+    {
+     "nome": "Termoforo cervicale imetec",
+     "formato": "confortevole, lavabile, anallergico",
+     "prezzo": 49.9,
+     "prezzoPieno": 69.9,
+     "unita": "",
+     "sconto": 29,
+     "soloSoci": false
+    },
+    {
+     "nome": "Ferro verticale steam style 4301 ariete",
+     "formato": "",
+     "prezzo": 23.9,
+     "prezzoPieno": 34.9,
+     "unita": "",
+     "sconto": 32,
+     "soloSoci": false
+    },
+    {
+     "nome": "1 piazza",
+     "formato": "",
+     "prezzo": 19.9,
+     "prezzoPieno": 29.9,
+     "unita": "",
+     "sconto": 33,
+     "soloSoci": false
+    },
+    {
+     "nome": "1 piazza e mezzo",
+     "formato": "",
+     "prezzo": 24.5,
+     "prezzoPieno": 35.9,
+     "unita": "",
+     "sconto": 32,
+     "soloSoci": false
+    },
+    {
+     "nome": "2 piazze",
+     "formato": "",
+     "prezzo": 29.9,
+     "prezzoPieno": 43.9,
+     "unita": "",
+     "sconto": 32,
+     "soloSoci": false
+    },
+    {
+     "nome": "Praline di cioccolato christmas dream feletti",
+     "formato": "250 g - cioccolato extra fondente",
+     "prezzo": 6.93,
+     "prezzoPieno": 9.9,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Vin santo del nonno",
+     "formato": "75 cl",
+     "prezzo": 4.89,
+     "prezzoPieno": 6.99,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Fantasia di vongole alla pescatora albatros",
+     "formato": "300 g",
+     "prezzo": 2.47,
+     "prezzoPieno": 4.95,
+     "unita": "",
+     "sconto": 50,
+     "soloSoci": false
+    },
+    {
+     "nome": "Polpo pulito meno30",
+     "formato": "1 kg circa",
+     "prezzo": 11.7,
+     "prezzoPieno": 19.5,
+     "unita": "al kg",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Sorbetto al limone di sicilia sorbissimo",
+     "formato": "750 g - pronto da bere",
+     "prezzo": 2.7,
+     "prezzoPieno": 4.5,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Tonno rio mare",
+     "formato": "7x65 g - all'olio di oliva",
+     "prezzo": 5.99,
+     "prezzoPieno": 9.99,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Sottoli montalbano",
+     "formato": "980 g - misto funghi, gran misto grigliato,",
+     "prezzo": 4.9,
+     "prezzoPieno": 9.8,
+     "unita": "",
+     "sconto": 50,
+     "soloSoci": false
+    },
+    {
+     "nome": "Riso basmati curtiriso",
+     "formato": "1 kg",
+     "prezzo": 1.79,
+     "prezzoPieno": 3.59,
+     "unita": "",
+     "sconto": 50,
+     "soloSoci": false
+    },
+    {
+     "nome": "La piadina loriana",
+     "formato": "x3 - 350 g - piadina romagnola igp",
+     "prezzo": 1.33,
+     "prezzoPieno": 2.22,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Caffè in caps dolce gusto nescafé",
+     "formato": "x90 - 720 g - Napoli",
+     "prezzo": 14.94,
+     "prezzoPieno": 24.9,
+     "unita": "a conf.",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Bevanda energy drink monster",
+     "formato": "50 cl - vari tipi",
+     "prezzo": 0.81,
+     "prezzoPieno": 1.35,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Parmigiano reggiano grattugiato dop parmareggio granterre",
+     "formato": "60 g - 30 mesi",
+     "prezzo": 0.99,
+     "prezzoPieno": 1.65,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Snack xxl parmigiano reggiano dop parmareggio",
+     "formato": "50 g",
+     "prezzo": 1.19,
+     "prezzoPieno": 1.99,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea vini eisacktal valle isarco doc kellerei cantina",
+     "formato": "75 cl - vari tipi",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Passito liquoroso doc pantelleria cantine pellegrino",
+     "formato": "50 cl",
+     "prezzo": 5.11,
+     "prezzoPieno": 6.39,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Vini villa folini",
+     "formato": "75 cl - pinot grigio collio doc, ribolla gialla,",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Vini doc rapitalà",
+     "formato": "75 cl - Alcamo,",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Amarone della valpolicella docg sartori",
+     "formato": "75 cl",
+     "prezzo": 17.44,
+     "prezzoPieno": 21.8,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Barbera frizzante del monferrato doc o barbera d’asti docg terredavino",
+     "formato": "75 cl",
+     "prezzo": 3.28,
+     "prezzoPieno": 4.69,
+     "unita": "cad.",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Chianti docg serristori",
+     "formato": "75 cl",
+     "prezzo": 3.49,
+     "prezzoPieno": 4.99,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Chianti classico docg fonterutoli mazzei",
+     "formato": "75 cl",
+     "prezzo": 15.92,
+     "prezzoPieno": 19.9,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Prosecco doc millesimato casa sant’orsola",
+     "formato": "75 cl - rosè, extra dry",
+     "prezzo": 3.78,
+     "prezzoPieno": 6.3,
+     "unita": "",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Franciacorta docg castel faglia",
+     "formato": "75 cl - brut nature",
+     "prezzo": 15.56,
+     "prezzoPieno": 19.45,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Latte in polvere crescita 4 junior mellin",
+     "formato": "770 g - gusto delicato",
+     "prezzo": 9.64,
+     "prezzoPieno": 12.06,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Latte di crescita 3 pro balance humana",
+     "formato": "800 g - in polvere",
+     "prezzo": 8.99,
+     "prezzoPieno": 11.24,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Omogeneizzato di carne",
+     "formato": "2x80 g - vari gusti",
+     "prezzo": 1.59,
+     "prezzoPieno": 1.99,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Omogeneizzato di verdure",
+     "formato": "2x80 g - vari gusti",
+     "prezzo": 1.35,
+     "prezzoPieno": 1.69,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Omogeneizzato al formaggio plasmon",
+     "formato": "2x80 g - formaggino fuso",
+     "prezzo": 1.96,
+     "prezzoPieno": 2.45,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Omogeneizzato di frutta plasmon",
+     "formato": "2x80 g - 100% naturale - vari gusti",
+     "prezzo": 1.19,
+     "prezzoPieno": 1.49,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Il biscotto plasmon",
+     "formato": "720 g - l'originale",
+     "prezzo": 5.4,
+     "prezzoPieno": 7.2,
+     "unita": "",
+     "sconto": 25,
+     "soloSoci": false
+    },
+    {
+     "nome": "Omogeneizzato semplicemente bio di carne plasmon",
+     "formato": "2x80 g - manzo con carote,",
+     "prezzo": 2.55,
+     "prezzoPieno": 3.19,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Omogeneizzato semplicemente bio plasmon",
+     "formato": "160 g - mela, pera",
+     "prezzo": 1.43,
+     "prezzoPieno": 1.79,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Mellin",
+     "formato": "90 g - mela fragola banana,",
+     "prezzo": 0.68,
+     "prezzoPieno": 0.85,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Latte in polvere crescita 3 mellin",
+     "formato": "770 g - gusto delicato",
+     "prezzo": 9.56,
+     "prezzoPieno": 11.96,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea detersivi e detergenti winni’s",
+     "formato": "vari tipi e formati",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Detersivo concentrato piatti titanium svelto",
+     "formato": "650 ml - 5x potere sgrassante",
+     "prezzo": 1.88,
+     "prezzoPieno": 2.69,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Detergente quasar",
+     "formato": "580 ml - spray - vari tipi",
+     "prezzo": 1.92,
+     "prezzoPieno": 2.75,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Detersivo liquido per lavatrice omino bianco",
+     "formato": "132 lavaggi - 3x1,76 litri - igienizzante,",
+     "prezzo": 8.3,
+     "prezzoPieno": 16.6,
+     "unita": "",
+     "sconto": 50,
+     "soloSoci": false
+    },
+    {
+     "nome": "Detersivo liquido per bucato renew perlana",
+     "formato": "28 lavaggi - 1,40 litri - vari tipi",
+     "prezzo": 3.48,
+     "prezzoPieno": 4.35,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Ammorbidente felce azzurra",
+     "formato": "40 lavaggi - 2 litri - classico",
+     "prezzo": 2.5,
+     "prezzoPieno": 3.14,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Profumatore wc bref",
+     "formato": "50 g - power active - oceano, lavanda",
+     "prezzo": 1.67,
+     "prezzoPieno": 2.09,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Sacchi pattumiera xl eco secco",
+     "formato": "x10 - 70x110 cm - con maniglia",
+     "prezzo": 1.53,
+     "prezzoPieno": 1.92,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Tovaglioli gran ricamo perla",
+     "formato": "x45 - 38x38 - 2 veli decorato",
+     "prezzo": 0.79,
+     "prezzoPieno": 1.59,
+     "unita": "",
+     "sconto": 50,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea prodotti in carta magia del natale thun nicky",
+     "formato": "vari tipi e formati",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Con brindisi di capodanno linea spazzolini elettrici oral-b",
+     "formato": "vari tipi",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Dentifricio oral-b",
+     "formato": "75 ml - vari tipi",
+     "prezzo": 1.39,
+     "prezzoPieno": 1.99,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Shampoo head&shoulders",
+     "formato": "2x250 ml - vari tipi",
+     "prezzo": 4.97,
+     "prezzoPieno": 7.1,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea prodotti per capelli sunsilk",
+     "formato": "vari tipi e formati",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Doccia gel o doccia shampoo felce azzurra",
+     "formato": "400 ml - doccia gel",
+     "prezzo": 1.62,
+     "prezzoPieno": 2.7,
+     "unita": "cad.",
+     "sconto": 40,
+     "soloSoci": false
+    },
+    {
+     "nome": "Bagnodoccia neutro roberts",
+     "formato": "450 ml - vari tipi",
+     "prezzo": 2.3,
+     "prezzoPieno": 3.3,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Crema mani concentrata neutrogena",
+     "formato": "50 ml - profumata",
+     "prezzo": 3.33,
+     "prezzoPieno": 4.76,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Linea prodotti per la cura del viso e del corpo venus",
+     "formato": "vari tipi e formati",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Bastoncini cotonati cotoneve",
+     "formato": "x100",
+     "prezzo": 1.36,
+     "prezzoPieno": 1.71,
+     "unita": "",
+     "sconto": 20,
+     "soloSoci": false
+    },
+    {
+     "nome": "Veline tuscany",
+     "formato": "x80 - 4 veli",
+     "prezzo": 1.89,
+     "prezzoPieno": 2.71,
+     "unita": "",
+     "sconto": 30,
+     "soloSoci": false
+    },
+    {
+     "nome": "Accappatoio adulti con cappuccio special caleffi home",
+     "formato": "",
+     "prezzo": 19.9,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Set spugna 1+1 special caleffi home",
+     "formato": "450g. Composto da",
+     "prezzo": 6.9,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Completo letto in caldo cotone caleffi home",
+     "formato": "",
+     "prezzo": 29.9,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Nelle misure:",
+     "formato": "",
+     "prezzo": 4.9,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Guanciale memory caleffi home",
+     "formato": "",
+     "prezzo": 24.9,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Beauty rigido canova lancetti",
+     "formato": "",
+     "prezzo": 12.9,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Trolley rigido taormina ravizzoni",
+     "formato": "",
+     "prezzo": 25.9,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Zaino leonardo lancetti",
+     "formato": "",
+     "prezzo": 24.9,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Monopoli lilo & stitch",
+     "formato": "",
+     "prezzo": 22.9,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Giochi famiglia globo",
+     "formato": "",
+     "prezzo": 9.9,
+     "prezzoPieno": null,
+     "unita": "cad.",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Scacchi dama tria",
+     "formato": "",
+     "prezzo": 16.9,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Lisciani",
+     "formato": "",
+     "prezzo": 8.9,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Tombola deluxe dal negro",
+     "formato": "",
+     "prezzo": 19.9,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Carte mercante in fiera dal negro",
+     "formato": "",
+     "prezzo": 15.9,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Affari tuoi clementoni",
+     "formato": "",
+     "prezzo": 23.9,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Giubbotto uomo con cappuccio o piumino donna lonsdale",
+     "formato": "",
+     "prezzo": 49,
+     "prezzoPieno": 69,
+     "unita": "",
+     "sconto": 29,
+     "soloSoci": false
+    },
+    {
+     "nome": "Accappatoio con cappuccio adulti soul caleffi home",
+     "formato": "",
+     "prezzo": 29.9,
+     "prezzoPieno": 44.9,
+     "unita": "",
+     "sconto": 33,
+     "soloSoci": false
+    },
+    {
+     "nome": "Semplice, comoda, online.",
+     "formato": "",
+     "prezzo": 59.9,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": null,
+     "soloSoci": false
+    },
+    {
+     "nome": "Friggitrice ad aria potenza 1700 watt",
+     "formato": "10 litri",
+     "prezzo": null,
+     "prezzoPieno": null,
+     "unita": "",
+     "sconto": 10,
+     "soloSoci": false
+    }
+   ],
+   "pdf": "https://www.coopfirenze.it/content/dam/unicoop/negozi-e-promo/negozi/volantini/ufi-a/PROMO%2026%20A%20GS%20UFI_14.pdf"
+  }
+ ]
+}

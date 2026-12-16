@@ -1,7 +1,7 @@
 // Service worker generato da build.mjs: non modificare public/sw.js a mano.
 // Strategia: l'app si apre SUBITO dalla cache (anche senza rete); gli aggiornamenti
 // arrivano quando cambia questo file (nuova versione) e la pagina si ricarica da sola.
-const CACHE = 'spesa-9c28e6cfe0';
+const CACHE = 'spesa-836ee200ef';
 const FILE = ["./","config.js","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","icons/icon.svg","index.html","js/chunk-JQFVWNH5.js","js/main.js","js/store-VRFZLTZD.js","manifest.webmanifest","style.css"];
 
 self.addEventListener('install', (e) => {
@@ -19,6 +19,14 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  // Le offerte Coop cambiano ogni settimana: prima la rete, la copia salvata solo se offline.
+  if (url.pathname.endsWith('/offerte.json')) {
+    e.respondWith(fetch(e.request).then((net) => {
+      if (net.ok) caches.open(CACHE).then((c) => c.put(url.pathname, net.clone()));
+      return net;
+    }).catch(() => caches.match(url.pathname)));
+    return;
+  }
   // Le pagine (navigazione) usano sempre index.html dalla cache.
   const richiesta = e.request.mode === 'navigate' ? new URL('./', self.registration.scope).href : e.request;
   e.respondWith(
